@@ -1,16 +1,18 @@
-package com.ivanbazan.pages;
+package com.ivanbazan.pages.opencart;
 
 import java.net.URISyntaxException;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 
-import com.ivanbazan.utils.UrlHelper;
+import com.ivanbazan.pages.common.BasePage;
+import com.ivanbazan.utils.common.AppConfig;
+import com.ivanbazan.utils.opencart.UrlHelper;
 
 public class MyAccountPage extends BasePage {
 
     public MyAccountPage(WebDriver webDriver) {
-        super(webDriver);
+        super(webDriver, AppConfig.getInstance().get("OPENCART_BASE_URL"));
     }
 
     @Override

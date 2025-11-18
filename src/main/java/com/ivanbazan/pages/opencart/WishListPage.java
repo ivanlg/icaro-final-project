@@ -1,4 +1,4 @@
-package com.ivanbazan.pages;
+package com.ivanbazan.pages.opencart;
 
 import java.net.URISyntaxException;
 
@@ -6,13 +6,15 @@ import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 
-import com.ivanbazan.utils.ProductHelper;
-import com.ivanbazan.utils.UrlHelper;
+import com.ivanbazan.pages.common.BasePage;
+import com.ivanbazan.utils.common.AppConfig;
+import com.ivanbazan.utils.opencart.ProductHelper;
+import com.ivanbazan.utils.opencart.UrlHelper;
 
 public class WishListPage extends BasePage {
 
     public WishListPage(WebDriver webDriver) {
-        super(webDriver);
+        super(webDriver, AppConfig.getInstance().get("OPENCART_BASE_URL"));
     }
 
     @Override

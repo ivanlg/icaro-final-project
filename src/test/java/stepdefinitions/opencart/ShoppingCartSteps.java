@@ -1,7 +1,6 @@
-package stepdefinitions;
+package stepdefinitions.opencart;
 
 import io.cucumber.java.en.*;
-import io.cucumber.java.lu.an;
 
 import static org.testng.Assert.*;
 
@@ -9,8 +8,8 @@ import java.net.URISyntaxException;
 
 import org.openqa.selenium.WebDriver;
 
-import com.ivanbazan.pages.ProductCategoryPage;
-import com.ivanbazan.pages.ShoppingCartPage;
+import com.ivanbazan.pages.opencart.ProductCategoryPage;
+import com.ivanbazan.pages.opencart.ShoppingCartPage;
 
 public class ShoppingCartSteps {
     private final WebDriver driver;

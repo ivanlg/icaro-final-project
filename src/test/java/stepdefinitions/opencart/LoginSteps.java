@@ -1,4 +1,4 @@
-package stepdefinitions;
+package stepdefinitions.opencart;
 
 import io.cucumber.java.en.*;
 
@@ -8,9 +8,9 @@ import java.net.URISyntaxException;
 
 import org.openqa.selenium.WebDriver;
 
-import com.ivanbazan.pages.LoginPage;
-import com.ivanbazan.pages.MyAccountPage;
-import com.ivanbazan.utils.TestConfig;
+import com.ivanbazan.pages.opencart.LoginPage;
+import com.ivanbazan.pages.opencart.MyAccountPage;
+import com.ivanbazan.utils.opencart.TestConfig;
 
 public class LoginSteps {
     private LoginPage loginPage;

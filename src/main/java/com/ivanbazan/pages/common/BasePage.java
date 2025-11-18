@@ -1,11 +1,11 @@
-package com.ivanbazan.pages;
+package com.ivanbazan.pages.common;
 
 import org.openqa.selenium.By;
 import org.openqa.selenium.WebDriver;
 import org.openqa.selenium.support.ui.ExpectedConditions;
 import org.openqa.selenium.support.ui.WebDriverWait;
 
-import com.ivanbazan.utils.AppConfig;
+import com.ivanbazan.utils.common.AppConfig;
 
 import java.net.URISyntaxException;
 import java.time.Duration;
@@ -16,17 +16,17 @@ public abstract class BasePage {
     protected String baseURL;
     protected int timeout;
 
-    protected BasePage(WebDriver webDriver) {
-        this.baseURL = AppConfig.getInstance().get("BASE_URL");
+    protected BasePage(WebDriver webDriver, String baseURL) {
+        this.baseURL = baseURL;
         this.timeout = Integer.parseInt(AppConfig.getInstance().get("TIMEOUT"));
 
         this.webDriver = webDriver;
         this.wait = new WebDriverWait(this.webDriver, Duration.ofSeconds(this.timeout));
     }
 
-    abstract void open() throws URISyntaxException;
+    protected abstract void open() throws URISyntaxException;
 
-    abstract boolean isDisplayed();
+    protected abstract boolean isDisplayed();
 
     /**
      * Check if an element is visible on the page.

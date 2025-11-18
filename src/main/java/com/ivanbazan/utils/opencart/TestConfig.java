@@ -1,4 +1,4 @@
-package com.ivanbazan.utils;
+package com.ivanbazan.utils.opencart;
 
 public class TestConfig {
     public static final String TEST_USER_EMAIL = "ivanbazan7286@gmail.com";

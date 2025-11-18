@@ -1,4 +1,4 @@
-package com.ivanbazan.utils;
+package com.ivanbazan.utils.opencart;
 
 import java.net.URISyntaxException;
 

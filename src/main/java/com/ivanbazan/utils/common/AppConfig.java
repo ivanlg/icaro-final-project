@@ -1,4 +1,4 @@
-package com.ivanbazan.utils;
+package com.ivanbazan.utils.common;
 
 import io.github.cdimascio.dotenv.Dotenv;
 
